@@ -1,0 +1,23 @@
+*{margin:0;padding:0;box-sizing:border-box;outline:0;text-decoration:none;list-style:none}
+html{scroll-behavior:smooth}
+.header{box-sizing:border-box;width:100%;position:fixed;z-index:1000px}
+.header-1{background-color:#296e57;display:flex;justify-content:center}
+.header-1__list{display:flex;align-items:center;gap:150px}
+.header-1__list a{color:#fff;font-size:1.2rem}
+.header-1__img{width:60px;height:60px;border-radius:50%;border:1px solid #fff;margin-top:5px}
+.header-2{display:flex;background-color:#428b73;padding:10px;justify-content:center;align-items:center;gap:45%;color:#fff}
+.header{content:'';display:table;clear:both}
+.product{width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:200px 150px}
+.photo{width:35%}
+.headphone{width:500px;height:350px}
+.info{width:65%}
+.info h1{margin-bottom:10px}
+.color{display:flex;gap:2px;margin-bottom:10px}
+.col-red{width:20px;height:20px;background-color:red;border-radius:50%}
+.col-green{width:20px;height:20px;background-color:green;border-radius:50%}
+.col-orange{width:20px;height:20px;background-color:orange;border-radius:50%}
+.desc{text-align:justify;margin-bottom:10px}
+.category{margin-bottom:10px}
+.rating{margin:10px 0}
+.btn{width:100%;margin-bottom:2px;padding:3px 0;border:1px solid #fff;cursor:pointer;font-family:'Times New Roman',Times,serif;font-weight:700}
+.btn:hover{background-color:#cd5c5c;color:#fff}

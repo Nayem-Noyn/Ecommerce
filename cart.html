@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Project</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playwrite+CA:wght@100..400&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- header starts here -->
+    <div class="header">
+        <div class="header-1">
+            <ul class="header-1__list">
+                <a href="index.html"><li>Home</li>
+                <a href="register.html"><li>Register</li>
+                <a href="login.html"><li>Login</li>
+                <a href="logout.html"><li>Logout</li>
+                <a href="contact.html"><li>Contact</li>
+                <a href="#"><img src="nayem.jpg" alt="photo of nayem" class="header-1__img"><li></li></a>                    
+            </ul>
+        </div>
+        <div class="header-2">
+            <h1>Ariya Express</h1>
+            <p><i class="fa fa-shopping-cart" aria-hidden="true" class="icon"></i> Cart 2 Products - $124.40</p>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-1">
+            <div class="card-1_div-1">
+                <h3>Shopping Cart [2 items]</h3><br>
+                <div class="card-1_div-1_d1">
+                    <p><input type="checkbox" name="checkbox" id="checkbox"> Select all items</p>
+                    <button class="del_btn"><i class="fa fa-trash" aria-hidden="true"></i></button>
+                    <a href="index.html" class="shop_more">Shop More</a>
+                </div>
+            </div>
+            <br>
+            <div class="card-1_div-2">
+                <input type="checkbox" name="checkbox" id="checkbox">
+                <img src="headphone.jpg" alt="photo of headphone" class="headphone">
+                <h3>Sony V-4 Headphone<br><span style="font-size: 1rem;">Price: $225.99</span><br><span style="font-size: 1rem; color: red;">Free Shipping</span></h3>
+                <div class="card-1_div-2_btn">
+                    <button class="del_btn"><i class="fa fa-trash" aria-hidden="true"></i></button><br><br>
+                    <button class="del_btn"><i class="fa fa-plus" aria-hidden="true"></i></button> 3
+                    <button class="del_btn"><i class="fa fa-minus" aria-hidden="true"></i></button>
+                </div>
+            </div>
+            <br>
+            <div class="card-1_div-2">
+                <input type="checkbox" name="checkbox" id="checkbox">
+                <img src="computer.jpg" alt="photo of headphone" class="headphone">
+                <h3>Sony V-4 Computer<br><span style="font-size: 1rem;">Price: $115.99</span><br><span style="font-size: 1rem; color: red;">+ Shipping cost $2.50</span></h3>
+                <div class="card-1_div-2_btn">
+                    <button class="del_btn"><i class="fa fa-trash" aria-hidden="true"></i></button><br><br>
+                    <button class="del_btn"><i class="fa fa-plus" aria-hidden="true"></i></button> 1
+                    <button class="del_btn"><i class="fa fa-minus" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="card-2">
+            <div class="card-2_div-1">
+                <h3 style="text-align: center;">Payment Summary</h3><br>
+                <div class="subtotal">
+                    <p>Subtotal:</p>
+                    <p><b>$341.88</b></p>
+                </div>
+                <br>
+                <div class="subtotal">
+                    <p>Shipping cost:</p>
+                    <p><b>$2.50</b></p>
+                </div>
+                <br>
+                <div class="subtotal">
+                    <p>Total cost:</p>
+                    <p><b>$344.38</b></p>
+                </div>
+                <br>
+            <button class="pay_now">Pay Now</button>
+            </div>
+            <br>
+            <div class="card-2_div-2">
+                <p>Payment Method</p>
+                <div class="payment_method">
+                    <button class="payment_icon"><i class="fa fa-cc-visa" aria-hidden="true"></i></button>
+                    <button class="payment_icon"><i class="fa fa-cc-paypal" aria-hidden="true"></i></button>
+                    <button class="payment_icon"><i class="fa fa-cc-mastercard" aria-hidden="true"></i></button>
+                    <button class="payment_icon"><i class="fa fa-cc-discover" aria-hidden="true"></i></button>
+                    <button class="payment_icon"><i class="fa fa-google-wallet" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

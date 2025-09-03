@@ -1,0 +1,16 @@
+*{margin:0;padding:0;box-sizing:border-box;outline:0;text-decoration:none;list-style:none}
+html{scroll-behavior:smooth}
+.header{box-sizing:border-box;width:100%;position:fixed;z-index:1000px}
+.header-1{background-color:#296e57;display:flex;justify-content:center}
+.header-1__list{display:flex;align-items:center;gap:150px}
+.header-1__list a{color:#fff;font-size:1.2rem}
+.header-1__img{width:60px;height:60px;border-radius:50%;border:1px solid #fff;margin-top:5px}
+.header{content:'';display:table;clear:both}
+.registration{padding:150px 100px;text-align:center;width:100%}
+.form{box-shadow:1px 1px 4px;padding:10px 10px;width:50%;margin:0 auto}
+.div-1{display:flex;justify-content:space-around;align-items:center;margin-bottom:5px}
+.div-1 p{width:8%}
+.form_1{width:90%;padding:5px 3px}
+.area{width:90%;height:100px;padding:5px 3px;resize:none}
+.btn{font-family:'Times New Roman',Times,serif;background-color:#ebe8e4;width:15%;border:none;padding:5px 0;font-weight:700;cursor:pointer;margin-top: 5px;}
+.btn:hover{background-color:#cd5c5c;color:#fff}

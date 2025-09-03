@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Project</title>
+    <link rel="stylesheet" href="ecommerce-desktop.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playwrite+CA:wght@100..400&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- header starts here -->
+    <div class="header">
+        <div class="header-1">
+            <ul class="header-1__list">
+                <a href="index.html"><li>Home</li>
+                <a href="register.html"><li>Register</li>
+                <a href="login.html"><li>Login</li>
+                <a href="logout.html"><li>Logout</li>
+                <a href="contact.html"><li>Contact</li>
+                <a href="profile.html"><img src="nayem.jpg" alt="photo of nayem" class="header-1__img"><li></li></a>                    
+            </ul>
+        </div>
+        <div class="header-2">
+            <h1>Ariya Express</h1>
+            <a href="cart.html" class="cart"><p><i class="fa fa-shopping-cart" aria-hidden="true" class="icon"></i> Cart 2 Products - $124.40</p></a>
+        </div>
+    </div>
+    <!-- header ends here -->
+    <!-- banner starts here -->
+    <div class="banner">
+        <div class="banner__marquee">
+            <h1>50% Sales going on</h1>
+        </div>
+        <div class="banner__div">
+            <div class="banner__div1">
+                <i class="fa fa-truck" aria-hidden="true"></i>
+                <p>Shipment within 7 days</p>
+            </div>
+            <div class="banner__div2">
+                <i class="fa fa-commenting-o" aria-hidden="true"></i>
+                <p>Suport 24/7</p>
+            </div>
+            <div class="banner__div3">
+                <i class="fa fa-credit-card" aria-hidden="true"></i>
+                <p>Safe Payment</p>
+            </div>
+        </div>
+    </div>
+    <!-- banner ends here -->
+    <!-- body starts here -->
+    <div class="main">
+        <div class="list_item">
+            <h1>Categories</h1>
+            <ul>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Telephone"> Telephone</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Tablets"> Tablets</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Televisions"> Televisions</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Computers"> Computers</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Headphones"> Headphones</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Smart_Home"> Smart Home</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Mobile"> Mobile</li>
+                <li><input type="checkbox" name="checkbox" id="checkbox" value="Laptop"> Laptop</li>
+            </ul><br>
+            <h1>Price Range</h1>
+            <ul>
+                <li><input type="radio" name="radio" id="radio" value="[0,20]"> $0-$20</li>
+                <li><input type="radio" name="radio" id="radio" value="[21,50]"> $21-$50</li>
+                <li><input type="radio" name="radio" id="radio" value="[51,100]"> $51-$100</li>
+                <li><input type="radio" name="radio" id="radio" value="[101,300]"> $101-$300</li>
+                <li><input type="radio" name="radio" id="radio" value="[301+]"> $301+</li>              
+            </ul><br>
+            <h1>Shipping Options</h1>
+            <ul>
+                <li><input type="radio" name="radio" id="radio" value="Free"> Free Shipping</li>
+                <li><input type="radio" name="radio" id="radio" value="Paid"> Paid Shipping</li>                
+            </ul>
+        </div>
+        <div class="main-body">
+            <div class="dropdown-search">
+                <div class="dropdown">
+                    <label for="">Sort by: </label>
+                    <select class="select">
+                        <option value="Most Sold First">Most Sold First</option>
+                        <option value="Most Sold Last">Most Sold Last</option>
+                    </select>
+                </div>
+                <div class="search">
+                    <input type="search" placeholder="search product" class="main-search">
+                    <input type="button" value="Search" class="btn-search">
+                </div>
+            </div>
+            <br><br><br><br>
+            <div class="card">
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="telephone.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Telephone</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="telephone.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="tablet.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Tablet</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="tablet.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="television.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Television</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="television.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="computer.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Computer</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="computer.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="headphone.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Headphone</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="headphone.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="smart_home.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Samrt Home</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="smart_home.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="Mobile.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Mobile</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="mobile.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+                <div class="card_1">
+                    <div class="card_stock_info">
+                        <p>5 in Stock</p>
+                        <hr>
+                        <p>3 Sold</p>
+                    </div>
+                    <img src="laptop.jpg" alt="photo of headphone" class="headphone">
+                    <div class="card_info">
+                        <h4>Sony V-4 Laptop</h4>
+                        <div class="color">
+                            <div class="col-red"></div>
+                            <div class="col-green"></div>
+                            <div class="col-orange"></div>
+                        </div>
+                        <p class="desc">Consetetur et dolores magna eos dolore tempor at consetetur dolor.....<a href="laptop.html">Learn More</a></p>
+                        <p><b>$225.99</b></p>
+                        <p class="rating">Rating: 4.5/5</p>
+                        <input type="button" class="add_to_card" value="ADD TO CARD">
+                    </div>
+                </div>
+            </div>
+            <br><br>
+            <div class="page_number">
+                <button class="btn"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+                <button class="btn">1</button>
+                <button class="btn">2</button>
+                <button class="btn">3</button>
+                <button class="btn">4</button>
+                <button class="btn">5</button>
+                <button class="btn">6</button>
+                <button class="btn">7</button>
+                <button class="btn">8</button>
+                <button class="btn">9</button>
+                <button class="btn">10</button>
+                <button class="btn">...</button>
+                <button class="btn">50</button>
+                <button class="btn"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </div>
+    <!-- body ends here -->
+</body>
+</html>
